@@ -1,0 +1,1172 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <title>MZ Islam - Ph.D.  | Machine Learning | Sejong University</title>
+  <meta name="author" content="Muhammad Zubair Islam">
+  <meta name="description" content="Muhammad Zubair Islam - Sejong University, Seoul, South Korea. Research in Computer Vision and AI.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Open Graph Meta Tags for Social Media -->
+  <meta property="og:title" content="Muhammad Zubair Islam - Assistant Professor | Machine Learning | Sejong University">
+  <meta property="og:description" content="Muhammad Zubair Islam - Sejong University, Seoul, South Korea. Research in Computer Vision and AI.">
+  <meta property="og:image" content="https://zubair1811.github.io/mzislam/images/Profile.png">
+  <meta property="og:image:alt" content="Muhammad Zubair Islam Profile Photo">
+  <meta property="og:url" content="https://github.com/zubair1811.io/mzislam/">
+  <meta property="og:type" content="profile">
+  <meta property="profile:first_name" content="Muhammad Zubair">
+  <meta property="profile:last_name" content="Islam">
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Muhammad Zubair Islam - Ph.D. Student | Machine Learning | Sejong University">
+  <meta name="twitter:description" content="Muhammad Zubair Islam - Sejong University, Seoul, South Korea. Research in Computer Vision and AI.">
+  <meta name="twitter:image" content="https://github.com/zubair1811.io/mzislam/images/Profile.png">
+  
+  <!-- Additional SEO Meta Tags -->
+  <meta name="keywords" content="Muhammad Zubair Islam, Machine Learning, Computer Vision, Sejong University, AI Research">
+  <meta name="robots" content="index, follow">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      background-color: #fafafa; /* Changed from #ffffff to a softer off-white */
+      color: #2c3e50; /* Changed from #333 to a more sophisticated dark blue-gray */
+    }
+    
+    /* Navigation Bar */
+    .navbar {
+      background: linear-gradient(135deg, #e8f4fd 0%, #d1e7dd 100%); /* Softer blue-green gradient */
+      box-shadow: 0 2px 15px rgba(52, 152, 219, 0.15); /* Slightly stronger shadow */
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 0;
+    }
+    
+    .nav-container {
+      max-width: 900px; /* Increased from 800px */
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.7rem 2rem; /* Reduced from 1rem to 0.7rem */
+    }
+    
+    .nav-logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #2980b9; /* More refined blue */
+      text-decoration: none;
+    }
+    
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 0.8rem; /* Reduced from 1.2rem */
+    }
+    
+    .nav-link {
+      text-decoration: none;
+      color: #34495e; /* Sophisticated dark gray-blue */
+      font-weight: 700;
+      font-size: 1rem; /* Reduced from 1.1rem */
+      padding: 0.4rem 0.8rem; /* Reduced horizontal padding from 1rem to 0.8rem */
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+    
+    .nav-link:hover {
+      background-color: #3498db; /* Refined blue */
+      color: white;
+      transform: translateY(-2px);
+    }
+    
+    /* Mobile menu toggle */
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    
+    .nav-toggle span {
+      width: 25px;
+      height: 3px;
+      background-color: #2196F3;
+      margin: 3px 0;
+      transition: 0.3s;
+    }
+    
+    /* Dark theme toggle button */
+    .theme-toggle {
+      background: none;
+      border: 2px solid #34495e; /* Match nav-link color */
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: #34495e;
+      transition: all 0.3s ease;
+      margin-left: 0.5rem; /* Reduced from 1rem */
+    }
+    
+    .theme-toggle:hover {
+      background-color: #34495e;
+      color: white;
+      transform: rotate(180deg);
+    }
+    
+    /* Luck icon styling - Back in navbar */
+    .luck-icon {
+      width: 40px;
+      height: 40px;
+      margin-left: 0.5rem;
+      border-radius: 50%;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(243, 156, 18, 0.3);
+    }
+    
+    .luck-icon:hover {
+      transform: scale(1.15) rotate(10deg);
+      box-shadow: 0 4px 12px rgba(243, 156, 18, 0.5);
+    }
+    
+    /* Luck bubble animation */
+    .luck-bubble {
+      position: fixed;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #f39c12;
+      pointer-events: none;
+      z-index: 9999;
+      animation: bubbleFloatRight 2s ease-out forwards;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    
+    @keyframes bubbleFloatRight {
+      0% {
+        opacity: 1;
+        transform: translateX(0) translateY(0) scale(1);
+      }
+      50% {
+        opacity: 1;
+        transform: translateX(80px) translateY(60px) scale(1.2);
+      }
+      100% {
+        opacity: 0;
+        transform: translateX(150px) translateY(60px) scale(0.8);
+      }
+    }
+    
+    /* Dark theme for luck bubble */
+    body.dark-theme .luck-bubble {
+      color: #ffd700;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    
+    /* Dark theme for luck icon */
+    body.dark-theme .luck-icon {
+      box-shadow: 0 2px 8px rgba(255, 215, 0, 0.4);
+    }
+    
+    body.dark-theme .luck-icon:hover {
+      box-shadow: 0 4px 12px rgba(255, 215, 0, 0.6);
+    }
+    
+    /* Main content styling */
+    .main-content {
+      max-width: 900px; /* Increased from 800px */
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    
+    /* Section headers */
+    heading {
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #2980b9; /* Match nav-logo color */
+      display: block;
+      margin: 2rem 0 1rem 0;
+      padding-bottom: 0.5rem;
+      border-bottom: 3px solid #e8f4fd; /* Softer blue */
+    }
+    
+    /* Profile section */
+    .profile-section {
+      /* background: linear-gradient(135deg, #f8fbff 0%, #e3f2fd 100%); */
+      border-radius: 15px;
+      /* padding: 2rem; */
+      margin-bottom: 2rem;
+      /* box-shadow: 0 4px 15px rgba(33, 150, 243, 0.1); */
+    }
+    
+    name {
+      font-size: 2.5em;
+      font-weight: bold;
+      color: #2980b9; /* Consistent with headers */
+      display: block;
+    }
+    
+    /* Icon styling */
+    .icon img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      transition: transform 0.3s ease;
+    }
+    
+    .icon:hover img {
+      transform: scale(1.1);
+    }
+    
+    /* Paper container - Change from table to flex layout */
+    .paper-container {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem; /* Reduced from 1.5rem */
+      margin-top: 0.5rem;
+    }
+    
+    /* Individual paper card */
+    .paper-item {
+      display: flex;
+      /* background: linear-gradient(135deg, #f8fbff 0%, #e8f4fd 100%); */
+      border-radius: 15px;
+      padding: 1rem 0 1rem 1rem; /* Reduced right padding, kept left padding */
+      /* box-shadow: 0 4px 15px rgba(52, 152, 219, 0.15); */
+      transition: all 0.3s ease;
+      gap: 1rem;
+    }
+    
+    .paper-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(52, 152, 219, 0.2);
+    }
+    
+    /* Paper image section */
+    .paper-item-img {
+      flex-shrink: 0;
+      width: 200px; /* Reduced from 250px */
+    }
+    
+    .paper-item-img img {
+      width: 100%;
+      height: 100px; /* Reduced from 120px */
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(52, 152, 219, 0.25);
+      transition: transform 0.3s ease;
+    }
+    
+    .paper-item-img img:hover {
+      transform: scale(1.05);
+    }
+    
+    /* Paper content section */
+    .paper-item-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      padding-right: 1rem; /* Add right padding to maintain some spacing from edge */
+    }
+    
+    .paper-item-content p {
+      line-height: 1.0em;
+      margin: 0;
+      text-align: left; /* Explicitly set left alignment */
+    }
+    
+    papertitle {
+      font-size: 1.0em;
+      font-weight: bold;
+      color: #2980b9;
+      display: block;
+      margin-bottom: 0.0rem;
+      text-align: left; /* Explicitly set left alignment for title */
+    }
+    
+    /* Dark theme for paper items */
+    body.dark-theme .paper-item {
+      background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+    
+    body.dark-theme .paper-item:hover {
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    }
+    
+    body.dark-theme .paper-item-img img {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+    
+    /* Responsive design for paper items */
+    @media (max-width: 768px) {
+      .paper-item {
+        flex-direction: column;
+        gap: 0.8rem; /* Reduced from 1rem */
+        padding: 0.8rem; /* Reduced from 1rem */
+      }
+      
+      .paper-item-img {
+        width: 100%;
+        align-self: center;
+      }
+      
+      .paper-item-img img {
+        max-width: 250px; /* Reduced from 300px */
+        margin: 0 auto;
+        display: block;
+      }
+    }
+    
+    /* News section - Enhanced with scrolling */
+    .news-section {
+      border-radius: 15px;
+      margin: 1rem 0;
+      box-shadow: 0 6px 20px rgba(52, 152, 219, 0.15); /* Enhanced shadow */
+      position: relative;
+      height: 300px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #f8fbff 0%, #e8f4fd 100%); /* Very subtle blue gradient */
+    }
+    
+    .news-container {
+      height: 100%;
+      overflow-y: scroll; /* Always show scroll */
+      padding: 1.5rem;
+      scroll-behavior: smooth;
+    }
+    
+    /* Custom scrollbar - Make it more visible */
+    .news-container::-webkit-scrollbar {
+      width: 12px;
+    }
+    
+    .news-container::-webkit-scrollbar-track {
+      background: rgba(52, 152, 219, 0.15); /* Refined blue */
+      border-radius: 10px;
+      margin: 5px;
+    }
+    
+    .news-container::-webkit-scrollbar-thumb {
+      background: linear-gradient(135deg, #3498db, #2980b9); /* Refined blue gradient */
+      border-radius: 10px;
+      border: 2px solid rgba(248, 251, 255, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .news-container::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(135deg, #2980b9, #2471a3); /* Darker refined blue */
+      border: 2px solid rgba(248, 251, 255, 0.1);
+    }
+    
+    /* Firefox scrollbar */
+    .news-container {
+      scrollbar-width: auto;
+      scrollbar-color: #3498db rgba(52, 152, 219, 0.15);
+    }
+    
+    /* Remove fade effects since we want visible scrollbar */
+    .news-section::before,
+    .news-section::after {
+      display: none;
+    }
+    
+    /* News items */
+    .news-item {
+      padding: 0.4rem 0;
+      border-bottom: 1px solid rgba(52, 152, 219, 0.2); /* Refined blue border */
+      transition: all 0.3s ease;
+      border-radius: 8px;
+      margin-bottom: 0.2rem;
+    }
+    
+    .news-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+    
+    .news-item:hover {
+      background-color: rgba(52, 152, 219, 0.1); /* Refined blue hover */
+      padding: 0.4rem 0.6rem;
+      margin: 0 -0.6rem 0.2rem -0.6rem;
+      transform: translateX(5px);
+    }
+    
+    .news-item:last-child:hover {
+      margin-bottom: -0.4rem; /* Reduced from -0.8rem */
+    }
+    
+    /* Adjust line height for news items */
+    .news-item p {
+      line-height: 1.5em !important; /* Reduced from 1.8em */
+      margin: 0; /* Remove any default margins */
+    }
+    
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #e8f4fd 0%, #d1e7dd 100%); /* Match navbar */
+      padding: 2rem;
+      margin-top: 3rem;
+      border-radius: 15px 15px 0 0;
+      text-align: center;
+      color: #2980b9; /* Refined blue */
+    }
+    
+    /* Others section styling */
+    .others-content {
+      /* Remove background and styling to match bio section */
+      padding: 0;
+      margin: 1rem 0 0 0;
+    }
+    
+    .others-content ul {
+      margin: 0;
+      padding-left: 1.5rem;
+    }
+    
+    .others-content > ul {
+      padding-left: 0;
+    }
+    
+    .others-content li {
+      margin-bottom: 0.3rem; /* Reduced from 0.5rem */
+      line-height: 1.4; /* Reduced line height */
+    }
+    
+    .others-content > ul > li {
+      font-weight: 600;
+      color: #2980b9; /* Consistent blue */
+      margin-bottom: 0.5rem;
+    }
+    
+    .others-content ul ul {
+      margin-top: 0.3rem; /* Reduced from 0.5rem */
+      padding-left: 2rem;
+    }
+    
+    .others-content ul ul li {
+      font-weight: normal;
+      color: #2c3e50; /* Match body color */
+      line-height: 1.4;
+      margin-bottom: 0.2rem;
+    }
+    
+    /* Links */
+    a {
+      color: #3498db; /* Refined blue for links */
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    
+    a:hover {
+      color: #2980b9; /* Darker blue on hover */
+      text-decoration: underline;
+    }
+    
+    /* Scroll indicator */
+    .scroll-indicator {
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 0.8rem;
+      color: rgba(41, 128, 185, 0.6); /* Refined blue with transparency */
+      pointer-events: none;
+      z-index: 2;
+    }
+    
+    /* Dark theme styles */
+    body.dark-theme {
+      background-color: #121212;
+      color: #e0e0e0;
+    }
+    
+    body.dark-theme .navbar {
+      background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+    }
+    
+    body.dark-theme .nav-logo {
+      color: #64b5f6;
+    }
+    
+    body.dark-theme .nav-link {
+      color: #90caf9;
+    }
+    
+    body.dark-theme .nav-link:hover {
+      background-color: #1976d2;
+      color: white;
+    }
+    
+    body.dark-theme .theme-toggle {
+      border-color: #90caf9;
+      color: #90caf9;
+    }
+    
+    body.dark-theme .theme-toggle:hover {
+      background-color: #90caf9;
+      color: #121212;
+    }
+    
+    body.dark-theme .profile-section {
+      background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+      color: #e0e0e0;
+    }
+    
+    body.dark-theme name {
+      color: #64b5f6;
+    }
+    
+    body.dark-theme heading {
+      color: #64b5f6;
+      border-bottom-color: #2d2d2d;
+    }
+    
+    body.dark-theme .news-section {
+      background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+    
+    body.dark-theme .news-item {
+      border-bottom-color: rgba(144, 202, 249, 0.2);
+    }
+    
+    body.dark-theme .news-item:hover {
+      background-color: rgba(144, 202, 249, 0.1);
+    }
+    
+    body.dark-theme .news-container::-webkit-scrollbar-track {
+      background: rgba(144, 202, 249, 0.1);
+    }
+    
+    body.dark-theme .news-container::-webkit-scrollbar-thumb {
+      background: linear-gradient(135deg, #64b5f6, #1976d2);
+    }
+    
+    body.dark-theme .paper-item-img img {
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    }
+    
+    body.dark-theme papertitle {
+      color: #64b5f6;
+    }
+    
+    body.dark-theme a {
+      color: #64b5f6;
+    }
+    
+    body.dark-theme a:hover {
+      color: #90caf9;
+    }
+    
+    body.dark-theme .others-content > ul > li {
+      color: #64b5f6;
+    }
+    
+    body.dark-theme .others-content ul ul li {
+      color: #e0e0e0;
+    }
+    
+    body.dark-theme footer {
+      background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+      color: #64b5f6;
+    }
+    
+    body.dark-theme .scroll-indicator {
+      color: rgba(100, 181, 246, 0.6);
+    }
+    
+    /* Project Cards (补充卡片样式) */
+    .projects-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      align-items: stretch; /* 改为 stretch 让卡片撑满容器 */
+      width: 100%;
+    }
+    .project-card {
+      background: linear-gradient(135deg, #f8fbff 0%, #e8f4fd 100%);
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(52, 152, 219, 0.15);
+      width: 100%;           /* 与 paper-item 一致 */
+      max-width: none;        /* 移除最大宽度限制 */
+      padding: 1rem 0 1rem 1rem; /* 与 paper-item 一致 */
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      margin: 0 0 0 0;       /* 与 paper-item 一致 */
+    }
+    .project-card:hover {
+      transform: translateY(-4px) scale(1.01);
+      box-shadow: 0 8px 24px rgba(52, 152, 219, 0.25);
+    }
+    .project-card img {
+      width: 220px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-right: 2rem;
+      box-shadow: 0 4px 15px rgba(52, 152, 219, 0.25);
+      flex-shrink: 0;
+    }
+    .project-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .project-title {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #2980b9;
+      margin-bottom: 0.5rem;
+      text-align: left;
+    }
+    .project-desc {
+      font-size: 1em;
+      color: #2c3e50;
+      margin-bottom: 1rem;
+      text-align: left;
+    }
+    .project-links {
+      text-align: left;
+    }
+    .project-links a {
+      margin-right: 1rem;
+      color: #3498db;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .project-links a:hover {
+      color: #2980b9;
+      text-decoration: underline;
+    }
+    @media (max-width: 900px) {
+      .project-card {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;      /* 保持一致 */
+        padding: 0.8rem;  /* 与 paper-item 一致 */
+      }
+      .project-card img {
+        margin-right: 0;
+        margin-bottom: 1rem;
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+      }
+      .project-info {
+        width: 100%;
+      }
+    }
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 60px;
+        flex-direction: column;
+        background: linear-gradient(135deg, #e8f4fd 0%, #d1e7dd 100%); /* Match navbar */
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(52, 152, 219, 0.15);
+        padding: 2rem 0;
+      }
+      
+      .nav-menu.active {
+        left: 0;
+      }
+      
+      .nav-toggle {
+        display: flex;
+      }
+      
+      .main-content {
+        padding: 1rem;
+      }
+      
+      name {
+        font-size: 2em;
+      }
+      
+      .news-section {
+        height: 280px; /* Smaller height on mobile */
+      }
+      
+      .news-container::-webkit-scrollbar {
+        width: 8px; /* Thinner scrollbar on mobile */
+      }
+      
+      .nav-container {
+        padding: 0.5rem 1rem; /* Reduced padding on mobile */
+      }
+      
+      .nav-link {
+        font-size: 1rem; /* Slightly smaller on mobile */
+        padding: 0.4rem 0.6rem; /* Even smaller padding on mobile */
+      }
+      
+      /* Adjust luck icon on mobile */
+      .luck-icon {
+        width: 35px;
+        height: 35px;
+        margin-left: 0.3rem;
+      }
+    }
+    
+    .github-stars {
+      display: inline-block;
+      font-size: 1em;
+      color: #f39c12;
+      font-weight: 600;
+      margin-left: 0.5em;
+      vertical-align: middle;
+    }
+    
+    /* ...existing code... */
+  body.dark-theme .project-card {
+    background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    color: #e0e0e0;
+  }
+  body.dark-theme .project-card:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  }
+  body.dark-theme .project-card img {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  }
+  body.dark-theme .project-title {
+    color: #64b5f6;
+  }
+  body.dark-theme .project-desc {
+    color: #e0e0e0;
+  }
+  body.dark-theme .project-links {
+    color: #e0e0e0;
+  }
+  body.dark-theme .project-links a {
+    color: #64b5f6;
+  }
+  body.dark-theme .project-links a:hover {
+    color: #90caf9;
+  }
+  body.dark-theme .github-stars {
+    color: #ffd700;
+  }
+  /* ...existing code... */
+  </style>
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="icon" type="image/png" href="images/user.png">
+  
+  <!-- JSON-LD Structured Data for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Zubair Islam",
+    "jobTitle": "Assistant Professor",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Sejong University",
+      "department": "AI and Robotics"
+    },
+    "image": "https://github.com/zubair1811.io/mzislam/images/Profile.png",
+    "url": "https://github.com/zubair1811.io/mzislam/",
+    "email": "mzislam@sejong.ac.kr",
+    "sameAs": [
+      "https://scholar.google.com/citations?hl=en&user=EASguk4AAAAJ&view_op=list_works&sortby=pubdate",
+      "https://github.com/zubair1811/",
+      "https://www.linkedin.com/in/mzubairislam/"
+    ],
+    "description": "Assistant Professor Department of AI and Robotics, Sejong University, Seoul South Korea, specializing in Computer Vision and AI Research"
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">M Zubair Islam</a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#news" class="nav-link">News</a></li>
+        <li><a href="#bio" class="nav-link">About</a></li>
+        <li><a href="#publications" class="nav-link">Publications</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+      </ul>
+
+      <div style="display: flex; align-items: center;">
+        <button class="theme-toggle" id="theme-toggle" title="Toggle dark mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <!-- <img src="images/icons/luck.gif" alt="Luck Icon" class="luck-icon" id="luck-icon" title="Good Luck!"> -->
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <!-- Home Section -->
+    <section id="home" class="profile-section">
+      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;"><tbody>
+        <tr style="padding:0px">
+          <td style="padding:2.5%;width:40%;max-width:30%">
+            <a href="images/Updated.png" target="_blank">
+              <img style="width:100%;max-width:100%; border-radius: 40%;" alt="M Zubair Islam, Sejong University, Seoul, South Korea" src="images/Updated.png" class="hoverZoomLink">
+            </a>
+          </td>
+          <td style="padding:2.5%;width:63%;vertical-align:middle">
+            <p style="text-align:left; display: flex; align-items: center;" >
+              <name>Muhammad Zubair Islam</name>
+            </p>
+          <p style="line-height: 1.8em;">Assistant Professor 
+            <br>
+            Department of AI and Robotics <br>
+            Sejong University, South Korea
+            <br>
+            <em><strong> Imagination is more important than knowledge</strong>. Knowledge is limited. Imagination encircles the world</em>
+            <br>
+          </p>
+          
+          <p style="text-align:left;">
+              <span class="icon" style="margin: 0.8%;"><a href="https://scholar.google.com/citations?hl=en&user=EASguk4AAAAJ&view_op=list_works&sortby=pubdate" target="_blank"><img src="images/icons/scholar_4.png" alt="Google Scholar"></a></span>
+              <span class="icon" style="margin: 0.8%;"><a href="https://github.com/zubair1811" target="_blank"><img src="images/icons/github_5.png" alt="GitHub"></a></span>
+              <span class="icon" style="margin: 0.8%;"><a href="mailto:mzislam@sejong.ac.kr"><img src="images/icons/email_icon_blue3.png" alt="Email"></a></span>
+              <span class="icon" style="margin: 0.8%;"><a href="https://www.linkedin.com/in/mzubairislam/" target="_blank"><img src="images/icons/linkedinblue3.png" alt="LinkedIn"></a></span>
+          </p>
+        </td>
+      </tr>
+      </tbody></table>
+    </section>
+
+    <!-- News Section -->
+    <section id="news">
+      <!-- <heading>📣News</heading> -->
+    <heading>News</heading>
+      <div class="news-section">
+        <div class="news-container">
+          <div class="news-item">
+            <p>
+              <strong>[09.2025]</strong>&nbsp;
+              <em>Our paper <strong>HFRF-Net</strong> is published by <span style="color:red;">Expert Systems with Applications</span> Journal  (<b>Q1 Top 10%</b>)</em>
+            </p>
+          </div>
+
+          <div class="news-item">
+            <p>
+              <strong>[03.2024]</strong>&nbsp;
+              <em> <strong>Join Sejong University</strong> as Assistant Professor in the <a href="https://imc.sejong.ac.kr/myboard/p1" target="_blank">Department of AI and Robotics</a>.</em>
+            </p>
+          </div>
+          <div class="news-item">
+            <p>
+              <strong>[09.2023]</strong>&nbsp;
+              <em> <a href="https://www.cbnu.msislab.com/copy-of-people" target="_blank">Join MSISLAB</a> as postdoctoral researcher at Chungbuk National University, South Korea  under the supervision of Prof. HyungWon Kim.</em>
+            </p>
+          </div>
+          <div class="news-item">
+            <p>
+              <strong>[08.2023]</strong>&nbsp;
+              <em>Completed PhD degree at Sejong University, Seoul, South Korea.</em>
+            </p>
+          </div>
+        </div>
+        <div class="scroll-indicator">↕️ Scroll</div>
+      </div>
+    </section>
+
+    <!-- Bio Section -->
+    <section id="bio">
+      <!-- <heading>😎Short Bio</heading> -->
+       <heading>Short Bio</heading>
+      <p>
+        ​I am currently a Assistant Professor in the <a href="https://imc.sejong.ac.kr/myboard/p1", target="_blank">Department of AI and Robotics</a>, <a href="https://www.sejong.ac.kr/kor/index.do", target="_blank"> Sejong University, Seoul, South Korea.</a>, and a member of <a href="https://home.sejong.ac.kr/~hyungkim/4.html", target="_blank"> Multi-modal Intelligent NEural System (MINES) Lab </a>.
+        Previously, I received the my Ph.D and M. Eng. degree from <a href="https://www.sejong.ac.kr/kor/index.do", target="_blank"> Sejong University, Seoul, South Korea</a>, under the supervison of <a href="https://home.sejong.ac.kr/~hyungkim/4.html", target="_blank">Prof. Hyung Seok Kim</a>.
+      </p>
+      <p>
+        My research focused on the intersection of deep learning and healthcare, particularly in Next-generation communication technologies (Tactile Internet, Internet of Senses).
+        <ul>
+          <li>Internet of Things</li>
+          <li>AI System (Machine Vision)</li>
+          <!-- <li>Third item</li> -->
+        </ul>
+      </p>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications">
+      <!-- <heading>📚Publications</heading> -->
+      <heading>Publications</heading>
+      <div class="paper-container">
+        <!-- Paper item -->
+          
+        <div class="paper-item">
+          <div class="paper-item-img">
+            <img src="images/papers/HFRF-Net-2025.png" alt="HFRF-Net paper">
+          </div>
+          <div class="paper-item-content">
+            <papertitle>Dual-task hierarchical feature refinement and fusion network for precise segmentation of surgical tools and polyps in endoscopy</papertitle>
+            <p>
+              Zain Ul Abidin, Rizwan Ali Naqvi, <strong>Muhammad Zubair Islam</strong>, Hyung Seok Kim, Abbas Jafar, Daesik Jeong, Seung-Won Lee
+              <br><br>
+              [<a href="https://www.sciencedirect.com/science/article/pii/S0957417425022377" target="_blank">paper</a>]
+            </p>
+          </div>
+        </div>
+
+        <!-- Paper item -->
+        <div class="paper-item">
+          <div class="paper-item-img">
+            <img src="images/papers/AMU-Net-2025.png" alt="AMU-Net paper">
+          </div>
+          <div class="paper-item-content">
+            <papertitle>Uncertainty-Aware Adaptive Multiscale U-Net for Low-Contrast Cardiac Image Segmentation</papertitle>
+            <p>
+              A. S. M. Sharifuzzaman Sagar, <strong>Muhammad Zubair Islam</strong>, Jawad Tanveer, Hyung Seok Kim
+              <br><br>
+              [<a href="https://www.mdpi.com/2076-3417/15/4/2222" target="_blank">paper</a>]
+            </p>
+          </div>
+        </div>
+
+
+        <!-- Paper item -->
+        <div class="paper-item">
+          <div class="paper-item-img">
+            <img src="images/papers/HAN-2024.png" alt="Head and Neck paper">
+          </div>
+          <div class="paper-item-content">
+            <papertitle>Automatic delineation and prognostic assessment of head and neck tumor lesion in multi-modality positron emission tomography/computed tomography images based on deep learning: A survey</papertitle>
+            <p>
+              Zain Ul Abidin, Rizwan Ali Naqvi, <strong>Muhammad Zubair Islam</strong>, Abbas Jafar, Seung-Won Lee, Hyung Seok Kim
+              <br><br>
+              [<a href="https://www.sciencedirect.com/science/article/pii/S092523122401302X" target="_blank">paper</a>]
+            </p>
+          </div>
+        </div>
+
+        <!-- Paper item -->
+        <div class="paper-item">
+          <div class="paper-item-img">
+            <img src="images/papers/ECI-TeleCaring-2024.png" alt="ECI-TeleCarin paper">
+          </div>
+          <div class="paper-item-content">
+            <papertitle>Enabling Pandemic-Resilient Healthcare: Edge-Computing-Assisted Real-Time Elderly Caring Monitoring System</papertitle>
+            <p>
+              <strong>Muhammad Zubair Islam</strong>, A. S. M. Sharifuzzaman Sagar, Hyung Seok Kim
+              <br><br>
+              [<a href="https://www.mdpi.com/2076-3417/14/18/8486" target="_blank">paper</a>]
+              [<a href="https://github.com/zubair1811/ECI-Elderly-TeleCaring-Monitoring-System.git" target="_blank">Code</a>]
+              [<a href="https://github.com/zubair1811/ECI-Elderly-TeleCaring-Monitoring-System/tree/main/Activity-Localization-Dataset" target="_blank">Dataeet</a>]
+            </p>
+          </div>
+        </div>
+
+              <!-- Paper item -->
+        <div class="paper-item">
+          <div class="paper-item-img">
+            <img src="images/papers/UA-FedRL-2024.png" alt="UA-FedRL">
+          </div>
+          <div class="paper-item-content">
+            <papertitle>Uncertainty-Aware Federated Reinforcement Learning for Optimizing Accuracy and Energy in Heterogeneous Industrial IoT</papertitle>
+            <p>
+              A. S. M. Sharifuzzaman Sagar, <strong>Muhammad Zubair Islam</strong>,Amir Haider, Hyung Seok Kim
+              <br><br>
+              [<a href="https://www.mdpi.com/2076-3417/14/18/8299" target="_blank">paper</a>]
+            </p>
+          </div>
+        </div>
+
+
+      
+        <!-- Paper item -->
+        <div class="paper-item">
+          <div class="paper-item-img">
+            <img src="images/papers/PET-CT-2023.png" alt="PT/CT Survey">
+          </div>
+          <div class="paper-item-content">
+            <papertitle>Deep learning for automatic tumor lesions delineation and prognostic assessment in multi-modality PET/CT: A prospective survey</papertitle>
+            <p>
+              <strong>Muhammad Zubair Islam</strong>, Rizwan Ali Naqvi, Amir Haider, Hyung Seok Kim
+              <br><br>
+              [<a href="https://www.sciencedirect.com/science/article/pii/S0952197623004608" target="_blank">paper</a>]
+            </p>
+          </div>
+        </div>
+
+
+
+
+    <!-- Services Section -->
+    <section id="services">
+      <heading>Services</heading>
+      <div class="services-content">
+        <ul>
+          <li>Teaching:
+            <ul>
+              <li> Internet of Things</li> 
+              <li> Computer Networks</li> 
+            </ul>
+          </li>
+          <li> Reviewer at reputed journals (Detailed history at <a href="https://www.webofscience.com/wos/author/record/HNR-1945-2023" target="_blank">Publoans</a> ):
+            <ul>
+              <li>Engineering Applications of Artificial Intelligenc</li>
+              <li>Journal of Digital Imaging</li> 
+              <li>Discover Sustainability</li> 
+              <li>Peer-to-Peer Networking and Applications</li> 
+              <li>Wireless Personal Communications</li> 
+              <li>IEEE Access</li> 
+              <li>Applied Sciences</li> 
+              <li>Electronics</li> 
+              <li>Sensors</li> 
+               <li>International Journal of Distributed Sensor Networks</li> 
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Visitor Map -->
+    <div style="text-align: center; margin: 2rem 0;">
+      <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=340&t=tt&d=LpkeCEOsLWcfMT_2Q--JRRvMAuxzTlQA23wCR6roJiY&co=2d78ad&cmo=3acc3a&cmn=ff5353&ct=ffffff&w=400'></script>
+    </div>
+  </div>
+
+  <footer>
+    <p>© Muhammad Zubair Islam | Homepage</p>
+    <p style="font-size:small;">
+      Design and source code from <a style="font-size:small;" href="https://jonbarron.info", target="_blank">Jon Barron's website</a>.
+    </p>
+  </footer>
+
+  <script>
+    // Mobile navigation toggle
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+    
+    // Close mobile menu when clicking on a link
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+    
+    // Smooth scrolling for navigation links with navbar offset
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const navbarHeight = document.querySelector('.navbar').offsetHeight;
+          const targetPosition = target.offsetTop - navbarHeight - 20; // 20px extra padding
+          
+          window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    
+    // Dark theme toggle functionality
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const body = document.body;
+    
+    // Check for saved theme preference or default to light mode
+    const currentTheme = localStorage.getItem('theme') || 'light';
+    if (currentTheme === 'dark') {
+      body.classList.add('dark-theme');
+      themeIcon.textContent = '☀️';
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      body.classList.toggle('dark-theme');
+      
+      if (body.classList.contains('dark-theme')) {
+        themeIcon.textContent = '☀️';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        themeIcon.textContent = '🌙';
+        localStorage.setItem('theme', 'light');
+      }
+    });
+    
+    // Luck icon click effect
+    const luckIcon = document.getElementById('luck-icon');
+    
+    luckIcon.addEventListener('click', function(e) {
+      // Create bubble element
+      const bubble = document.createElement('div');
+      bubble.className = 'luck-bubble';
+      bubble.textContent = 'Luck +1';
+      
+      // Position the bubble near the click
+      const rect = luckIcon.getBoundingClientRect();
+      bubble.style.left = (rect.left + rect.width / 2) + 'px';
+      bubble.style.top = rect.top + 'px';
+      
+      // Add to body
+      document.body.appendChild(bubble);
+      
+      // Remove after animation completes
+      setTimeout(() => {
+        bubble.remove();
+      }, 1500);
+      
+      // Add a little bounce effect to the icon
+      luckIcon.style.transform = 'scale(1.3) rotate(15deg)';
+      setTimeout(() => {
+        luckIcon.style.transform = '';
+      }, 200);
+    });
+    
+    // 自动抓取并显示 GitHub star 数
+    document.addEventListener("DOMContentLoaded", function() {
+      document.querySelectorAll('.github-stars').forEach(function(el) {
+        var repo = el.getAttribute('data-repo');
+        if (repo) {
+          fetch('https://api.github.com/repos/' + repo)
+            .then(response => response.json())
+            .then(data => {
+              if (data.stargazers_count !== undefined) {
+                el.innerHTML = '[Github ⭐ ' + data.stargazers_count + ']';
+              }
+            })
+            .catch(() => {
+              el.innerHTML = '';
+            });
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
+</html>
